@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+body {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #f1f8ff;
+}
+a {
+  text-decoration: none;
+  color: #0f172b;
+}
+h1 {
+  font-family: "Nunito", sans-serif;
+}
+.section-title,
+.sub-title {
+  font-size: 19px;
+  font-family: "Pacifico", cursive;
+  position: relative;
+}
+.section-title::before {
+  position: absolute;
+  content: "";
+  left: 522px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 2px;
+  background-color: #feaf39;
+  width: 45px;
+}
+.section-title::after,
+.sub-title::after {
+  position: absolute;
+  content: "";
+  right: 523px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 2px;
+  background-color: #feaf39;
+  width: 45px;
+}
+.sub-title::after {
+  left: 96px;
+  height: 3px;
+}
+.section-title ~ h1 {
+  font-family: Nunito;
+  font-weight: 800;
+}
+.hero-header {
+  background: linear-gradient(rgba(15, 23, 43, 0.9), rgba(15, 23, 43, 0.9)),
+    url(/imges/bg-hero.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@media (min-width: 992px) {
+  .navbar-dark {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: transparent !important;
+  }
+  .sticky-top.navbar-dark {
+    position: fixed;
+    background: #0f172b !important;
+  }
+}
+.hero-header img {
+  animation: imgRotate 50s linear infinite;
+}
+@keyframes imgRotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.service-item,
+.team-item {
+  box-shadow: 0 0 45px rgba(0, 0, 0, 0.08);
+  transition: 0.5s;
+  background-color: #fff;
+}
+.service-icon {
+  transition: 0.5s;
+}
+.service-item:hover {
+  color: #fff;
+  background-color: #feaf39 !important;
+}
+.service-item:hover .service-icon {
+  color: #fff !important;
+}
+.nav-item {
+  position: relative;
+}
+.nav-item a.active::after {
+  content: "";
+  height: 2px;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  background-color: #feaf39;
+}
+.team-item img {
+  transition: all 0.5s;
+}
+.team-item {
+  height: calc(100% - 47px);
+}
+.team-item:hover {
+  height: 100%;
+}
+.team-item:hover img {
+  transform: scale(1.1);
+}
+.team-icon {
+  border-radius: 50% 50% 0 0;
+  padding: 9px 11px;
+}
+/* video  */
+.video {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  min-height: 500px;
+  background: linear-gradient(rgba(15, 23, 43, 0.1), rgba(15, 23, 43, 0.1)),
+    url(/imges/video.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.btn-play {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  box-sizing: content-box;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  background-color: #feaf39;
+  padding: 19px 21px 19px 29px;
+}
+.btn-play span {
+  display: block;
+  border-left: 32px solid #0f172b;
+  border-top: 22px solid transparent;
+  border-bottom: 22px solid transparent;
+  position: relative;
+}
+.btn-play::before {
+  position: absolute;
+  content: "";
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: #feaf39;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: video-border 1500s ease-out infinite;
+}
+@keyframes video-border {
+  0% {
+    transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+    opacity: 1;
+  }
+}
+/* carousel  */
+.carousel-item {
+  flex: 0 0 calc(100% / 3) !important;
+}
+
+.social-icon:hover i {
+  color: #feaf39 !important;
+}
